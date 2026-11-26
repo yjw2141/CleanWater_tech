@@ -1,0 +1,783 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed-dim": "#93ccff", "on-primary-container": "#fdfcff", "on-secondary": "#ffffff", "surface-variant": "#d3e4fe", "inverse-primary": "#93ccff", "primary-container": "#007bb9", "secondary": "#565e74", "on-surface": "#0b1c30", "outline-variant": "#bfc7d2", "surface-container": "#e5eeff", "inverse-surface": "#213145", "surface-container-low": "#eff4ff", "secondary-fixed-dim": "#bec6e0", "on-error": "#ffffff", "on-tertiary-container": "#f9fdff", "on-secondary-fixed": "#131b2e", "surface": "#f8f9ff", "surface-container-highest": "#d3e4fe", "tertiary-fixed-dim": "#4cd7f6", "tertiary-container": "#008096", "primary": "#006194", "on-background": "#0b1c30", "secondary-fixed": "#dae2fd", "tertiary": "#006577", "secondary-container": "#dae2fd", "surface-dim": "#cbdbf5", "on-primary": "#ffffff", "on-secondary-container": "#5c647a", "surface-bright": "#f8f9ff", "surface-tint": "#006398", "on-secondary-fixed-variant": "#3f465c", "on-tertiary-fixed": "#001f26", "error": "#ba1a1a", "on-primary-fixed": "#001d31", "surface-container-lowest": "#ffffff", "outline": "#707881", "background": "#f8f9ff", "primary-fixed": "#cce5ff", "on-primary-fixed-variant": "#004b73", "on-error-container": "#93000a", "on-tertiary-fixed-variant": "#004e5c", "tertiary-fixed": "#acedff", "on-surface-variant": "#3f4850", "error-container": "#ffdad6", "on-tertiary": "#ffffff", "surface-container-high": "#dce9ff", "inverse-on-surface": "#eaf1ff" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "margin": "2rem", "gutter": "1.5rem", "space-lg": "1.5rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "space-xs": "0.25rem" }, "fontFamily": { "headline-md": [ "Plus Jakarta Sans" ], "title-md": [ "Inter" ], "label-sm": [ "Inter" ], "body-sm": [ "Inter" ], "body-md": [ "Inter" ], "title-sm": [ "Inter" ], "metric-display": [ "Inter" ], "headline-xl": [ "Plus Jakarta Sans" ], "headline-lg": [ "Plus Jakarta Sans" ], "label-md": [ "Inter" ], "headline-xl-mobile": [ "Plus Jakarta Sans" ], "body-lg": [ "Inter" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "headline-sm": [ "Plus Jakarta Sans" ] }, "fontSize": { "headline-md": [ "24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "title-md": [ "16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "body-sm": [ "12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" } ], "body-md": [ "14px", { "lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400" } ], "title-sm": [ "14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "600" } ], "metric-display": [ "32px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-xl": [ "48px", { "lineHeight": "56px", "letterSpacing": "-0.025em", "fontWeight": "700" } ], "headline-lg": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" } ], "headline-xl-mobile": [ "32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-lg": [ "16px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "400" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] border-b border-outline-variant/30"><div class="h-20 max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md shrink-0"><img alt="HydroPure Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm5T11RUsghHpxVWhAxkkyLDMbjMBv1h6KLuJqpnIm7KsmbjF1IxXvzeh9eXLvfZXCFQ3asOyozKWafQN3efAa6Iu9f3rFDFQKhhKFLX4gwWuP3UBT1vbEqsFnpE0qM22q__J5IAUOG4jA6OCg2zeECQgZRj9BmMAFLpSP05c2zcU67RzMSo5aThJSwAI-5kBVccUIBQXV9dbz1bADgc6yh_kzzBypm5ZFl8qWj8RoJ5CaoPiFu73B"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">CleanWaterTech</span><span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase hidden sm:block">RO Systems &amp; Ops</span></div></div><nav class="hidden xl:flex items-center gap-space-lg h-full" data-active-classes="text-primary font-semibold border-b-2 border-primary"><a class="inline-flex items-center h-full text-on-surface-variant hover:text-on-surface font-title-sm text-title-sm transition-colors" data-path="ro-solutions" href="#">설비 솔루션</a><a class="inline-flex items-center h-full text-on-surface-variant hover:text-on-surface font-title-sm text-title-sm transition-colors" data-path="maintenance-om" href="#">유지보수 &amp; O&amp;M</a><a class="inline-flex items-center h-full text-on-surface-variant hover:text-on-surface font-title-sm text-title-sm transition-colors" data-path="case-studies" href="#">수질 진단 사례</a><a class="inline-flex items-center h-full text-on-surface-variant hover:text-on-surface font-title-sm text-title-sm transition-colors" data-path="specs-docs" href="#">기술 자료</a><a class="inline-flex items-center h-full text-on-surface-variant hover:text-on-surface font-title-sm text-title-sm transition-colors" data-path="support" href="#">고객지원</a></nav><div class="flex items-center gap-space-md shrink-0"><div class="hidden md:flex flex-col text-right"><span class="font-label-sm text-label-sm text-tertiary flex items-center justify-end gap-space-xs"><span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>24/7 긴급 O&amp;M 지원</span><a class="font-title-sm text-title-sm text-on-surface hover:text-primary transition-colors tabular-nums font-semibold" href="tel:02-584-9020">010-7126-3232</a></div><a class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm bg-primary text-on-primary hover:bg-primary-container rounded-lg font-title-sm text-title-sm transition-colors shadow-sm" data-path="request-audit" href="#">현장 수질 진단 신청</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- 1. HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-surface-container-lowest py-space-xl lg:py-24">
+<!-- Subtle technical grid decoration -->
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,rgba(0,123,185,0.08),rgba(255,255,255,0))] pointer-events-none"></div>
+<div class="max-w-[1440px] mx-auto px-margin relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Hero Left Column -->
+<div class="lg:col-span-7 flex flex-col items-start">
+<!-- Tag Pill -->
+<div class="inline-flex items-center gap-space-xs px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm mb-space-md shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+<span class="w-2 h-2 rounded-full bg-primary -ml-3"></span>
+<span>정밀 역삼투압(RO) 막 분리 &amp; 스마트 유지관리 솔루션</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight mb-space-md max-w-2xl">
+            무중단 공정을 보장하는 <br class="hidden sm:inline">
+<span class="text-primary">산업용 RO 설비 구축</span> 및 전문 유지보수
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-space-lg max-w-xl">
+            반도체, 바이오, 발전소 및 식품제조 공정을 위한 초순수·순수 RO 멤브레인 맞춤 설계부터 24/7 원격 수질 모니터링, 막 세정(CIP), 부품 교체까지 원스톱 책임 엔지니어링을 제공합니다.
+          </p>
+<!-- Primary CTA actions -->
+<div class="flex flex-wrap items-center gap-space-md mb-space-lg w-full sm:w-auto">
+<a class="inline-flex items-center justify-center px-6 py-3.5 bg-primary text-on-primary font-title-sm text-title-sm rounded-lg hover:bg-primary-container transition-all shadow-md hover:shadow-lg" href="#audit-form">
+<span class="material-symbols-outlined text-[18px] mr-2">analytics</span>
+              무료 현장 수질 진단 신청
+            </a>
+<a class="inline-flex items-center justify-center px-6 py-3.5 bg-surface-container text-on-surface font-title-sm text-title-sm rounded-lg hover:bg-surface-variant transition-colors" href="tel:02-584-9020">
+<span class="material-symbols-outlined text-[18px] mr-2 text-primary">call</span>
+              엔지니어 직통 상담: 010-7126-3232</a>
+</div>
+<!-- Quick Trust Metrics Row -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md w-full pt-space-md border-t border-outline-variant/30">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-tertiary text-[20px]">verified_user</span>
+<span>24시간 긴급 대응 체계</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary text-[20px]">water_drop</span>
+<span>TDS/유량 회수율 99.8% 보증</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-tertiary text-[20px]">build_circle</span>
+<span>정기 막오염(Fouling) 예방</span>
+</div>
+</div>
+</div>
+<!-- Hero Right Column / Minimal KPI Telemetry Card -->
+<div class="lg:col-span-5 flex flex-col gap-space-md mt-space-lg lg:mt-0">
+<div class="relative bg-surface rounded-xl p-space-lg shadow-xl overflow-hidden">
+<!-- Header of card -->
+<div class="flex items-center justify-between pb-space-sm border-b border-outline-variant/20 mb-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold uppercase tracking-wider">RO Skid 원격 관제 라이브</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-mono">SYS-ONLINE #402</span>
+</div>
+<!-- Big Metric Badge -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg mb-space-md shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">평균 플랜트 가동 신뢰도</span>
+<div class="flex items-baseline justify-between mt-1">
+<span class="font-metric-display text-metric-display text-primary tracking-tight">99.9%</span>
+<span class="font-label-sm text-label-sm text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded font-medium">안정 가동 유지중</span>
+</div>
+</div>
+<!-- Telemetry Spec Rows -->
+<div class="space-y-space-xs mb-space-md">
+<div class="flex justify-between items-center py-2 px-3 bg-surface-container-low rounded">
+<span class="font-body-sm text-body-sm text-on-surface-variant">설계 처리 유량</span>
+<span class="font-title-sm text-title-sm text-on-surface font-mono">50 ~ 10,000 m³/day</span>
+</div>
+<div class="flex justify-between items-center py-2 px-3 bg-surface-container-low rounded">
+<span class="font-body-sm text-body-sm text-on-surface-variant">염분 및 무기물 제거율 (TDS)</span>
+<span class="font-title-sm text-title-sm text-on-surface font-mono">99.5% 이상 지속</span>
+</div>
+<div class="flex justify-between items-center py-2 px-3 bg-surface-container-low rounded">
+<span class="font-body-sm text-body-sm text-on-surface-variant">평균 차압 (Differential ΔP)</span>
+<span class="font-title-sm text-title-sm text-primary font-mono">1.2 ~ 1.5 bar (정상)</span>
+</div>
+</div>
+<!-- Client Proof Mini Strip -->
+<div class="pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">domain</span>
+<span class="font-label-md text-label-md text-on-surface">국내외 대형 플랜트 파트너십</span>
+</div>
+<span class="font-title-sm text-title-sm text-primary font-bold">120+ 플랜트</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. CERTIFICATIONS / PARTNERS TICKER -->
+<section class="w-full bg-surface-container-low py-space-md">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="flex flex-col md:flex-row items-center justify-between gap-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold shrink-0">
+          국제 표준 및 기술 규격 인증
+        </span>
+<div class="flex flex-wrap items-center gap-space-md md:gap-space-lg justify-center">
+<div class="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">ISO 9001 (품질경영)</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-tertiary text-[18px]">eco</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">ISO 14001 (환경경영)</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">water</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">K-Water 수처리 기술 인증</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-tertiary text-[18px]">engineering</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">산업통상자원부 NET 신기술</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">health_and_safety</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">NSF / ANSI 61 공인</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. KEY METRICS & ABOUT SECTION (Guaranteed Elimination of Scale) -->
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-[1440px] mx-auto px-margin">
+<!-- Section Header -->
+<div class="flex flex-col items-start max-w-3xl mb-space-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold mb-space-xs">
+          RO 엔지니어링 역량
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+          단 한 번의 공정 정지도 허용하지 않는 수질 관리 솔루션
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          역삼투(RO) 멤브레인의 스케일링, 무기물 침전 및 바이오파울링을 원천 차단하는 종합 사전 예방 정비 프로그램(Predictive Care)으로 필터 수명을 최대 40% 연장하고 연간 운영비용(OPEX)을 획기적으로 절감합니다.
+        </p>
+</div>
+<!-- 3-Column Minimalist KPI Data Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-space-xl">
+<div class="bg-surface p-space-lg rounded-xl shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">누적 플랜트 운영</span>
+<div class="font-headline-xl text-headline-xl text-primary font-bold my-space-xs tracking-tight">450+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            구축 및 24/7 정기 유지관리 중인 산업용 역삼투압 순수·초순수 플랜트
+          </p>
+</div>
+<div class="bg-surface p-space-lg rounded-xl shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">염분 배제율</span>
+<div class="font-headline-xl text-headline-xl text-tertiary font-bold my-space-xs tracking-tight">99.8%</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            장기 운전 시에도 안정적으로 유지되는 멤브레인 탈염률 및 전자급 순도 보장
+          </p>
+</div>
+<div class="bg-surface p-space-lg rounded-xl shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">비용 절감 효과</span>
+<div class="font-headline-xl text-headline-xl text-primary-container font-bold my-space-xs tracking-tight">35%</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            정밀 화학 세정(CIP)과 에너지 회수 장치(ERD) 최적화를 통한 소비전력 및 약품비 절감
+          </p>
+</div>
+</div>
+<!-- Technical Process Flow Diagram Box -->
+<div class="bg-surface-container-low rounded-xl p-space-lg">
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-space-md mb-space-md border-b border-outline-variant/30 gap-space-xs">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface font-bold">표준 다단 RO 공정 흐름 및 실시간 진단 포인트</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">원수부터 초순수(UPW) 생산까지 단계별 압력(P), 유량(Q), 전도도(Cond.) 센서 연계</p>
+</div>
+<span class="px-3 py-1 rounded bg-surface-container-highest text-primary font-label-sm text-label-sm font-semibold">
+            5-Stage Filtration Flow
+          </span>
+</div>
+<!-- Flow nodes -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-md">
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">01. 전처리 유닛</span>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold mt-1">Sand / 활성탄 필터</div>
+<div class="text-xs text-on-surface-variant mt-2 font-mono">SDI &lt; 3.0 유지</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">02. 정밀 여과</span>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold mt-1">마이크로 카트리지</div>
+<div class="text-xs text-on-surface-variant mt-2 font-mono">1~5 μm 미세입자 포집</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-primary font-semibold">03. 고압 펌프 가압</span>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold mt-1">High-Pressure Skid</div>
+<div class="text-xs text-primary mt-2 font-mono">압력 15~65 bar 제어</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-primary font-semibold">04. 막 분리 공정</span>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold mt-1">1st &amp; 2nd Pass RO</div>
+<div class="text-xs text-on-surface-variant mt-2 font-mono">TDS 99.8% 제거율</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm">
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">05. 고순도 폴리싱</span>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold mt-1">EDI 초순수 시스템</div>
+<div class="text-xs text-tertiary mt-2 font-mono">비저항 18.2 MΩ·cm</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. OUR SERVICES GRID (Complete RO Water Treatment Solutions) -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-[1440px] mx-auto px-margin">
+<!-- Section Header -->
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold mb-space-xs block">
+          전문 서비스 영역
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+          원수 특성에 맞춘 최적의 역삼투압(RO) 엔지니어링
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          기획, 공정 설계, 시공부터 일상적인 운전 모니터링과 긴급 장애 복구까지 종합 수처리 수명주기를 전담합니다.
+        </p>
+</div>
+<!-- 6 Service Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Service 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-primary text-[28px]">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+              산업용 RO 설비 턴키 구축
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+              공장 유휴 부지와 공정에 최적화된 스키드(Skid) 및 컨테이너형 RO 플랜트 맞춤 설계 및 현장 감리 시공.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold">스마트 스키드 솔루션</span>
+<span class="material-symbols-outlined text-primary text-[18px]">arrow_forward</span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-tertiary text-[28px]">cleaning_services</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+              RO 멤브레인 화학 세정(CIP)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+              오염 물질 분석(스케일, 바이오필름, 유기물)을 통한 맞춤 알칼리/산성 약품 세정 및 막 투수율 재생 서비스.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">정밀 CIP 클리닝</span>
+<span class="material-symbols-outlined text-tertiary text-[18px]">arrow_forward</span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-primary text-[28px]">sensors</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+              24/7 원격 수질 모니터링
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+              IoT 센서 기반 유량, 전기전도도(TDS), 전후단 차압(ΔP), 수온 데이터를 클라우드로 수집 및 이상 징후 조기 알림.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold">클라우드 SaaS 원격관제</span>
+<span class="material-symbols-outlined text-primary text-[18px]">arrow_forward</span>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-primary text-[28px]">swap_horizontal_circle</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+              소모품 &amp; 부품 정기 교체
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+              정품 멤브레인(Dow, Toray 등), 마이크로 카트리지, 안티스케일런트(스케일 방지제)의 주기적 납품 및 교체 작업.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold">정기 소모품 케어</span>
+<span class="material-symbols-outlined text-primary text-[18px]">arrow_forward</span>
+</div>
+</div>
+<!-- Service 5 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-tertiary text-[28px]">upgrade</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+              노후 RO 플랜트 리트로핏
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+              에너지 회수장치(ERD) 증설, 고효율 인버터 펌프 교체, 배관 라인 재설계로 가동 효율 극대화 및 탄소 배출 저감.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">에너지 최적화 개보수</span>
+<span class="material-symbols-outlined text-tertiary text-[18px]">arrow_forward</span>
+</div>
+</div>
+<!-- Service 6 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-primary text-[28px]">emergency</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">긴급 출동 O&amp;M
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+              예기치 못한 플랜트 다운 시 이동식 모바일 RO 트럭 급파 및 전문 엔지니어 4시간 내 현장 파견 긴급 지원.
+            </p>
+</div>
+<div class="pt-space-sm border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary font-semibold">24/7 모바일 순수 지원</span>
+<span class="material-symbols-outlined text-primary text-[18px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. RECENT RESULTS & PROVEN DEFENSE (전후 진단 및 개선 실적) -->
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-[1440px] mx-auto px-margin">
+<!-- Section Header -->
+<div class="flex flex-col items-start max-w-3xl mb-space-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold mb-space-xs">
+          실제 현장 개선 사례
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+          정밀 데이터로 증명하는 RO 플랜트 복원 및 정상화 실적
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          심각한 차압 상승, 수질 불량, 막 오염 문제를 엔지니어링 진단과 화학 세정으로 완벽히 해결한 실제 수행 사례입니다.
+        </p>
+</div>
+<!-- 3 Case Studies Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-space-lg">
+<!-- Case 1 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+<div class="p-space-lg">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-semibold mb-space-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+              생산 수량 98.5% 복원
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+              반도체 부품 H사 (경기 화성)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+              실리카(SiO₂) 및 무기물 스케일링으로 인한 2단 RO 차압 2.8 bar 급상승 이슈.
+            </p>
+<div class="bg-surface-container-low p-space-sm rounded-lg space-y-1 mb-space-md">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant font-medium">조치 내용:</span>
+<span class="text-on-surface font-semibold">특수 킬레이트제 투입 온사이트 CIP</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant font-medium">비용 절감:</span>
+<span class="text-primary font-bold">막 교체 비용 6,500만원 절약</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low px-space-lg py-space-sm border-t border-outline-variant/20 flex items-center justify-between text-xs font-mono text-on-surface-variant">
+<span>ΔP 복원: 2.8 bar → 1.2 bar</span>
+<span class="text-emerald-700 font-semibold">정상 가동</span>
+</div>
+</div>
+<!-- Case 2 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+<div class="p-space-lg">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-semibold mb-space-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+              미생물 생균수 Zero 달성
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+              제약·바이오 D사 (충북 오송)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+              RO 투과수 바이오파울링 및 미생물막 형성으로 의약품 주사용수(WFI) 기준 미달 위기.
+            </p>
+<div class="bg-surface-container-low p-space-sm rounded-lg space-y-1 mb-space-md">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant font-medium">조치 내용:</span>
+<span class="text-on-surface font-semibold">FDA 승인 과초산 살균 및 순환 세정</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant font-medium">품질 개선:</span>
+<span class="text-primary font-bold">GMP 검증 기준 100% 충족</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low px-space-lg py-space-sm border-t border-outline-variant/20 flex items-center justify-between text-xs font-mono text-on-surface-variant">
+<span>TOC 수치: 8 ppb 이하 달성</span>
+<span class="text-emerald-700 font-semibold">GMP 승인 완료</span>
+</div>
+</div>
+<!-- Case 3 -->
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm flex flex-col justify-between">
+<div class="p-space-lg">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-semibold mb-space-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
+              소비 전력 28% 절감
+            </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+              발전 플랜트 P사 (전남 광양)
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+              해수담수화(SWRO) 설비의 높은 펌프 전력비 및 잦은 고압배관 진동 문제.
+            </p>
+<div class="bg-surface-container-low p-space-sm rounded-lg space-y-1 mb-space-md">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant font-medium">조치 내용:</span>
+<span class="text-on-surface font-semibold">PX 에너지 회수장비(ERD) 도입 리트로핏</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant font-medium">연간 절감액:</span>
+<span class="text-primary font-bold">연 1억 2천만원 전력비 절감</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low px-space-lg py-space-sm border-t border-outline-variant/20 flex items-center justify-between text-xs font-mono text-on-surface-variant">
+<span>에너지 회수율: 96%</span>
+<span class="text-emerald-700 font-semibold">고효율 인증</span>
+</div>
+</div>
+</div>
+<!-- 100% Quality Assurance Guarantee Banner -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col sm:flex-row items-center justify-between gap-space-md shadow-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary text-[20px]">verified</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm text-on-surface font-bold">1년 무상 품질 및 수질 규격 보증제</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">CleanWaterTech의 모든 O&amp;M 정기 유지보수 및 세정 계약 건은 계약 기간 내 처리수질 규격 미달 시 무상 재조치를 보증합니다.</p>
+</div>
+</div>
+<a class="inline-flex items-center shrink-0 px-4 py-2 bg-surface-container-lowest text-primary hover:bg-surface text-xs font-semibold rounded shadow-sm" href="#audit-form">
+          보증 약관 확인하기
+        </a>
+</div>
+</div>
+</section>
+<!-- 6. WHY CHOOSE US (Enterprise Trust Pillar) -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold mb-space-xs block">
+          신뢰의 핵심 이유
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+          왜 국내 유수의 플랜트가 CleanWaterTech를 선택할까요?
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          숙련된 수처리 기술사와 검증된 친환경 엔지니어링 기술로 고객사의 생산 안전성을 최우선으로 지킵니다.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-primary text-[28px]">speed</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+            신속한 현장 긴급 출동 체계
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            전국 거점 엔지니어링 센터를 운영하여 수질 사고나 차압 급상승 시 24시간 내 긴급 현장 출동을 지원합니다.
+          </p>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-tertiary text-[28px]">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">
+            국제 공인 친환경 약품 &amp; CIP
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            식품, 제약, 음용수 규격(NSF/ANSI)에 부합하는 무독성 생분해성 세정제와 스케일 방지제를 적용하여 환경 부하와 작업 안전 위험을 최소화합니다.
+          </p>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center mb-space-md">
+<span class="material-symbols-outlined text-primary text-[28px]">engineering</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-space-xs">36년+ 경력의 수처리 기술사 전담
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            모든 현장 진단 및 O&amp;M 계획 수립에 평균 15년 이상의 플랜트 경력을 보유한 상하수도기술사 및 화공기술사진이 1:1 전담 배정됩니다.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. CLIENT TESTIMONIALS (고객사 설비 담당자 후기) -->
+<section class="w-full bg-surface-container-lowest py-space-xl">
+<div class="max-w-[1440px] mx-auto px-margin">
+<!-- Section Header -->
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 text-amber-900 font-label-sm text-label-sm font-semibold mb-space-xs">
+<span class="material-symbols-outlined text-amber-600 text-[16px]">star</span>
+          4.9 / 5.0 고객 만족도 — 120+ 플랜트 평가
+        </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+          현장 공정 총괄 책임자들의 생생한 평가
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">CleanWaterTech의 예방 정비 솔루션 도입 후 생산성과 유지관리 비용에서 실질적인 변화를 체감하고 있습니다.
+        </p>
+</div>
+<!-- 4 Testimonial Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Testimonial 1 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+            “RO 멤브레인 차압이 며칠 만에 급상승해 생산 라인이 멈출 뻔했는데, 4시간 만에 긴급 출동해 원인인 실리카 스케일을 정밀 세정으로 완벽히 제거해 주셨습니다. 멤브레인 전량 교체 비용을 아낄 수 있었습니다.”
+          </p>
+<div class="flex items-center gap-space-xs pt-space-sm border-t border-outline-variant/20">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center font-bold text-xs text-primary">이</div>
+<div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold">이진우 공장장</div>
+<div class="text-xs text-on-surface-variant">정밀화학 S사 설비운영팀</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+            “24/7 원격 모니터링 시스템을 도입한 이후, 엔지니어가 직접 오지 않아도 미세한 플럭스 저하나 온도 변화에 따른 스케일링 전조 증상을 미리 알려주어 정기 보전 계획을 세우기가 훨씬 수월해졌습니다.”
+          </p>
+<div class="flex items-center gap-space-xs pt-space-sm border-t border-outline-variant/20">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center font-bold text-xs text-tertiary">박</div>
+<div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold">박성현 수석연구원</div>
+<div class="text-xs text-on-surface-variant">바이오의약 C사 생산기술본부</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+            “기존 타사 시공 노후 RO 설비의 잦은 고장 때문에 골머리를 앓았는데, 귀사의&nbsp; 컨설팅을 통해 펌프와 에너지회수장치 교체만으로 전력 소비를 25% 이상 줄일 수 있었습니다.”
+          </p>
+<div class="flex items-center gap-space-xs pt-space-sm border-t border-outline-variant/20">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center font-bold text-xs text-primary">최</div>
+<div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold">최원석 플랜트 디렉터</div>
+<div class="text-xs text-on-surface-variant">식품제조 D사 기술인프라팀</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 4 -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed mb-space-md">
+            “무료 현장 수질 진단부터 리포트 수준이 타사와 차원이 달랐습니다. 주기적인 소통으로 장치 설비에 대한 책임감을 느낄 수 있었습니다."</p>
+<div class="flex items-center gap-space-xs pt-space-sm border-t border-outline-variant/20">
+<div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center font-bold text-xs text-tertiary">김</div>
+<div>
+<div class="font-title-sm text-title-sm text-on-surface font-semibold">김도형 팀장</div>
+<div class="text-xs text-on-surface-variant">반도체 소재 K사 환경안전팀</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. FREQUENTLY ASKED QUESTIONS (Accordion Layout) -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- FAQ Left Column -->
+<div class="lg:col-span-5 flex flex-col items-start">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold mb-space-xs">
+            자주 묻는 질문
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+            궁금하신 점이 <br class="hidden lg:inline">있으신가요?
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg">
+            RO 설비 운영, 멤브레인 세정 주기, 유지보수 계약 체계 등 기술 담당자분들이 자주 문의하시는 핵심 내용입니다.
+          </p>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm w-full">
+<span class="font-title-sm text-title-sm text-on-surface font-semibold block mb-1">엔지니어와의 직접 기술 상담이 필요하신가요?</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">전문 수처리 엔지니어가 플랜트 현장 도면과 수질 데이터를 바탕으로 무료 검토를 진행해 드립니다.</p>
+<a class="inline-flex items-center justify-center w-full py-2.5 bg-primary text-on-primary font-title-sm text-title-sm rounded hover:bg-primary-container transition-colors" href="tel:02-584-9020">
+<span class="material-symbols-outlined text-[18px] mr-2">phone_in_talk</span>010-7126-3232 기술지원팀 연결
+            </a>
+</div>
+</div>
+<!-- FAQ Right Column (Interactive details) -->
+<div class="lg:col-span-7 space-y-space-sm">
+<!-- Question 1 -->
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm p-space-md [&amp;_summary::-webkit-details-marker]:hidden" open="">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="font-title-md text-title-md text-on-surface font-semibold pr-space-sm">
+                RO 멤브레인의 적정 교체 주기와 세정(CIP) 주기는 어떻게 되나요?
+              </h3>
+<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform">
+                expand_more
+              </span>
+</summary>
+<div class="mt-space-sm pt-space-sm border-t border-outline-variant/20 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              원수의 탁도 및 전처리 상태에 따라 상이하나, 일반적으로 표준 CIP 세정 주기는 3~6개월(정규 투과유량이 10~15% 감소하거나 정규 차압이 15% 상승할 때)입니다. 적기에 올바른 약품으로 CIP를 시행할 경우 멤브레인 모듈 수명은 평균 3~5년까지 무리 없이 연장됩니다.
+            </div>
+</details>
+<!-- Question 2 -->
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm p-space-md [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="font-title-md text-title-md text-on-surface font-semibold pr-space-sm">
+                기존에 타사에서 설치한 노후 RO 설비도 유지보수 및 원격 모니터링이 가능한가요?
+              </h3>
+<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform">
+                expand_more
+              </span>
+</summary>
+<div class="mt-space-sm pt-space-sm border-t border-outline-variant/20 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              네, 가능합니다. 하이드로퓨어의 스마트 원격 진단 킷(Retrofit IoT Gateway)은 기존 계측기나 PLC 브랜드와 무관하게 4-20mA, Modbus 신호를 수집하여 즉시 연동됩니다. 배관 노후도 진단 및 펌프 효율 분석을 거쳐 리트로핏 솔루션도 함께 제안해 드립니다.
+            </div>
+</details>
+<!-- Question 3 -->
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm p-space-md [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="font-title-md text-title-md text-on-surface font-semibold pr-space-sm">
+                수질 오염이나 급작스러운 차압(ΔP) 상승 시 긴급 대응 시간은 얼마나 걸리나요?
+              </h3>
+<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform">
+                expand_more
+              </span>
+</summary>
+<div class="mt-space-sm pt-space-sm border-t border-outline-variant/20 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              수도권 및 중부권(충청/오송/화성 등 주요 산업단지)의 경우 접수 후 2~4시간 이내 엔지니어 긴급 현장 도착을 원칙으로 합니다. 남부권 역시 권역별 파트너 거점을 통해 신속 출동하며, 설비 셧다운 위험 시 비상 모바일 순수 공급 유닛을 병행 투입합니다.
+            </div>
+</details>
+<!-- Question 4 -->
+<details class="group bg-surface-container-lowest rounded-xl shadow-sm p-space-md [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex items-center justify-between cursor-pointer list-none">
+<h3 class="font-title-md text-title-md text-on-surface font-semibold pr-space-sm">
+                현장 수질 정밀 진단 및 견적 산출 시 별도의 출장 비용이 발생하나요?
+              </h3>
+<span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 transition-transform">
+                expand_more
+              </span>
+</summary>
+<div class="mt-space-sm pt-space-sm border-t border-outline-variant/20 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              아닙니다. 산업 플랜트 대상 1회차 현장 정밀 진단(원수 분석, 막오염 지수 SDI 측정, 운전 차압 점검, O&amp;M 최적화 진단 리포트 발송)은 전액 무료로 제공됩니다. 하단의 무료 진단 신청 양식을 작성해주시면 담당 엔지니어가 사전 연락 후 방문 일정을 조율합니다.
+            </div>
+</details>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. CALL TO ACTION & AUDIT REQUEST FORM (PureShield Form Layout Adapted) -->
+<section class="w-full bg-surface-container-low py-space-xl lg:py-24" id="audit-form">
+<div class="max-w-[1440px] mx-auto px-margin">
+<div class="bg-surface-container-lowest rounded-2xl shadow-xl overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12">
+<!-- Form Left Column: Benefits & Trust -->
+<div class="lg:col-span-5 p-space-lg lg:p-space-xl bg-surface flex flex-col justify-between">
+<div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold mb-space-sm">
+<span class="material-symbols-outlined text-[16px]">science</span>
+                엔지니어링 무료 기술 서비스
+              </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight mb-space-sm">
+                귀사 플랜트의 수질 상태와 RO 설비 효율을 무료로 진단해 드립니다
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-lg">
+                현장 수질 분석(TDS, SDI, 경도), 멤브레인 막 오염도 측정, 에너지 효율 진단 리포트를 무상으로 제공합니다.
+              </p>
+<div class="space-y-space-sm mb-space-lg">
+<div class="flex items-center gap-space-sm text-on-surface font-title-sm text-title-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>상하수도기술사진의 현장 방문 맞춤 수질 진단</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface font-title-sm text-title-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>CIP 화학 세정 주기 및 전력 절감 리포트 제공</span>
+</div>
+<div class="flex items-center gap-space-sm text-on-surface font-title-sm text-title-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>노후 부품 교체 견적 및 성능 개선안 100% 무료 산출</span>
+</div>
+</div>
+</div>
+<!-- Direct Hotline Callout -->
+<div class="pt-space-md border-t border-outline-variant/30 flex items-center justify-between">
+<div>
+<span class="text-xs text-on-surface-variant block">신속한 일정 조율 유선 문의</span>
+<a class="font-title-md text-title-md text-primary font-bold" href="tel:02-584-9020">010-7126-3232</a>
+</div>
+<span class="text-xs px-2.5 py-1 bg-surface-container-high rounded text-on-surface-variant font-semibold">평일 08:30 ~ 18:30</span>
+</div>
+</div>
+<!-- Form Right Column: Actual Form Elements -->
+<div class="lg:col-span-7 p-space-lg lg:p-space-xl flex flex-col justify-center">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold mb-1">
+              현장 정밀 수질 진단 신청서
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-lg">
+              필요한 정보를 기재해 주시면, 관할 지역 수처리 전문 엔지니어가 2시간 내 유선으로 상세 일정을 안내해 드립니다.
+            </p>
+<form class="space-y-space-md" onsubmit="event.preventDefault(); document.getElementById('submission-success').classList.remove('hidden'); this.classList.add('opacity-50', 'pointer-events-none');">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1">
+                    회사명 / 사업장 위치 <span class="text-error">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded border border-outline-variant/60 focus:border-primary focus:outline-none text-body-md text-on-surface bg-surface-container-lowest placeholder:text-outline-variant" placeholder="예: (주)한국첨단소재 화성사업장" required="" type="text">
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1">
+                    담당자 성함 및 직함 <span class="text-error">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded border border-outline-variant/60 focus:border-primary focus:outline-none text-body-md text-on-surface bg-surface-container-lowest placeholder:text-outline-variant" placeholder="예: 김민수 공정팀장" required="" type="text">
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1">
+                    연락처 (휴대전화) <span class="text-error">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded border border-outline-variant/60 focus:border-primary focus:outline-none text-body-md text-on-surface bg-surface-container-lowest placeholder:text-outline-variant" placeholder="010-0000-0000" required="" type="tel">
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1">
+                    회사 이메일 <span class="text-error">*</span>
+</label>
+<input class="w-full h-10 px-3 rounded border border-outline-variant/60 focus:border-primary focus:outline-none text-body-md text-on-surface bg-surface-container-lowest placeholder:text-outline-variant" placeholder="engineer@company.co.kr" required="" type="email">
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1">
+                  설비 형태 및 적용 분야 <span class="text-error">*</span>
+</label>
+<select class="w-full h-10 px-3 rounded border border-outline-variant/60 focus:border-primary focus:outline-none text-body-md text-on-surface bg-surface-container-lowest">
+<option value="upw">산업용 순수/초순수 RO (반도체/전자/화학)</option>
+<option value="pharma">식품 및 바이오 제약용 정제수(PW/WFI)</option>
+<option value="swro">해수담수화(SWRO) 및 보일러 용수</option>
+<option value="commercial">일반 상업/빌딩용 지하수 여과 및 연수</option>
+<option value="reuse">산업 폐수 재이용 RO 플랜트</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface font-semibold mb-1">
+                  일일 처리 유량 또는 현재 겪고 계신 문제점
+                </label>
+<textarea class="w-full p-3 rounded border border-outline-variant/60 focus:border-primary focus:outline-none text-body-md text-on-surface bg-surface-container-lowest placeholder:text-outline-variant" placeholder="예: 일 500톤 사용 중이나 최근 1개월 간 1st Pass 차압이 1.0 bar 상승하여 생산 수량이 15% 줄었습니다. 빠른 현장 점검 요청합니다." rows="3"></textarea>
+</div>
+<div class="pt-2">
+<button class="w-full py-3.5 bg-primary text-on-primary font-title-sm text-title-sm rounded-lg hover:bg-primary-container transition-all shadow-md hover:shadow-lg flex items-center justify-center" type="submit">
+<span class="material-symbols-outlined text-[18px] mr-2">send</span>
+                  무료 현장 수질 진단 신청서 제출하기
+                </button>
+<p class="text-center text-xs text-on-surface-variant mt-2">
+                  * 제출하신 기업 정보는 수질 진단 일정 조율 및 기술 보고서 제공 목적으로만 안전하게 사용됩니다.
+                </p>
+</div>
+</form>
+<div class="hidden mt-4 p-4 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 text-center font-body-sm text-body-sm" id="submission-success">
+<span class="font-bold block text-sm mb-1">신청서가 성공적으로 접수되었습니다.</span>
+              담당 수처리 엔지니어가 검토 후 남겨주신 연락처로 2시간 내 연락드리겠습니다.
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low border-t border-outline-variant/40 pt-space-xl pb-space-lg"><div class="max-w-[1440px] mx-auto px-margin flex flex-col gap-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-gutter"><div class="lg:col-span-2 flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><img alt="HydroPure Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDScGBVOZXSlAF5QgOfLYvsyTW38O16SrZEn7-1Xk3OqlLiwZ3BPoIA8FUQLceNe7FGBbvQddKevlMxg3raKekVLasWLvokh1l-6dUrqwKdIOCkW3gqox4_RfUIk4_3CRBuWzwqU27izYLNFZK9P-9Oeg6AlcRANCkOqYj777QhDCpDpCvKx_fIboM2JnvpdbCyCFbqavH9JPPHYkHpzN6AoyeUiYzeb_1iLdu1VRM8"><span class="font-headline-sm text-headline-sm text-on-surface font-bold">HydroPure Industrial</span></div><p class="font-body-md text-body-md text-on-surface-variant max-w-md">초순수 및 산업용 역삼투(RO) 멤브레인 필터레이션 설계, 시공, 실시간 원격 수질 진단 및 24/7 전문 종합 O&amp;M 엔지니어링 솔루션을 제공합니다.</p><div class="flex items-center gap-space-sm pt-space-xs"><span class="inline-flex items-center px-space-xs py-0.5 rounded border border-outline-variant/60 bg-surface-container-lowest font-label-sm text-label-sm text-on-surface-variant">ISO 9001:2015</span><span class="inline-flex items-center px-space-xs py-0.5 rounded border border-outline-variant/60 bg-surface-container-lowest font-label-sm text-label-sm text-on-surface-variant">ISO 14001:2015</span><span class="inline-flex items-center px-space-xs py-0.5 rounded border border-outline-variant/60 bg-surface-container-lowest font-label-sm text-label-sm text-on-surface-variant">환경부 수처리 검증</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wide">RO 엔지니어링</span><nav class="flex flex-col gap-space-xs" data-active-classes="text-primary font-semibold"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="ro-solutions" href="#">초순수 플랜트 시스템</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="ro-solutions" href="#">산업폐수 재이용 RO</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="ro-solutions" href="#">해수담수화 SWRO 유닛</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="specs-docs" href="#">멤브레인 모듈 규격</a></nav></div><div class="flex flex-col gap-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wide">유지관리 프로그램</span><nav class="flex flex-col gap-space-xs" data-active-classes="text-primary font-semibold"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="maintenance-om" href="#">정기 CIP 정밀 세정</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="maintenance-om" href="#">차압(DP) 및 유량 원격 모니터링</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="maintenance-om" href="#">오토클리닝 멤브레인 교체 주기 관리</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="case-studies" href="#">수질 개선 진단 보고서</a></nav></div><div class="flex flex-col gap-space-sm"><span class="font-title-sm text-title-sm text-on-surface font-bold uppercase tracking-wide">엔지니어링 지원 센터</span><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant"><span class="text-on-surface font-semibold">하이드로퓨어 테크놀로지스(주)</span><span>서울특별시 금천구 디지털로 121 에이스가산타워 1104호</span><span>대표전화: 02-584-9020 | 팩스: 02-584-9029</span><span>기술지원 및 E-mail: ops@hydropure-eng.co.kr</span></div></div></div><div class="border-t border-outline-variant/30 pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><div class="flex items-center gap-space-md flex-wrap"><a class="hover:text-on-surface transition-colors font-medium" data-path="privacy-policy" href="#">개인정보처리방침</a><a class="hover:text-on-surface transition-colors" data-path="terms-of-service" href="#">서비스이용약관</a><a class="hover:text-on-surface transition-colors" data-path="specs-docs" href="#">플랜트 안전 가이드라인</a></div><p>© 2024 HydroPure Technologies Inc. All rights reserved. ISO Certified Facility.</p></div></div></footer>
+
+</body></html>

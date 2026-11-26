@@ -1,0 +1,6 @@
+{
+  "name": "CleanWaterTech — 산업용 RO 설비 및 O&M 엔지니어링",
+  "description": "반도체, 바이오, 발전소 및 식품제조 공정을 위한 산업용 역삼투압(RO) 설비 구축, 24/7 원격 수질 모니터링, CIP 화학 세정 및 전문 유지보수 플랫폼.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
