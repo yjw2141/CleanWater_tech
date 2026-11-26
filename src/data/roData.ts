@@ -17,10 +17,10 @@ export const BRAND_ASSETS = {
     'https://lh3.googleusercontent.com/aida/ALJJyrDScGBVOZXSlAF5QgOfLYvsyTW38O16SrZEn7-1Xk3OqlLiwZ3BPoIA8FUQLceNe7FGBbvQddKevlMxg3raKekVLasWLvokh1l-6dUrqwKdIOCkW3gqox4_RfUIk4_3CRBuWzwqU27izYLNFZK9P-9Oeg6AlcRANCkOqYj777QhDCpDpCvKx_fIboM2JnvpdbCyCFbqavH9JPPHYkHpzN6AoyeUiYzeb_1iLdu1VRM8',
   phoneDisplay: '010-7126-3232',
   phoneTel: 'tel:010-7126-3232',
-  officePhone: '02-584-9020',
-  fax: '02-584-9029',
-  email: 'ops@hydropure-eng.co.kr',
-  address: '서울특별시 금천구 디지털로 121 에이스가산타워 1104호',
+  officePhone: '010-7126-3232',
+  fax: '031-314-2322',
+  email: 'yjw2141@naver.com',
+  address: '본사:경기도 시흥시 신현로 342 공장:경기도 화성시 정남면 괘랑2길 94-18',
 };
 
 export const TELEMETRY_SITES: TelemetrySite[] = [
