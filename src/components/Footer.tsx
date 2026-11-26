@@ -20,8 +20,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenModal }) => {
               {!logoFailed ? (
                 <img
                   alt="HydroPure Logo"
-                  className="h-6 w-auto object-contain"
-                  src={BRAND_ASSETS.footerLogo}
+                  className="h-8 w-auto object-contain rounded"
+                  src="/assets/aistudio/____4ebb76a7.png"
                   referrerPolicy="no-referrer"
                   onError={() => setLogoFailed(true)}
                 />
@@ -31,24 +31,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenModal }) => {
                 </div>
               )}
               <span className="font-headline-sm text-headline-sm text-on-surface font-bold">
-                HydroPure Industrial
+                CleanWaterTech
               </span>
             </div>
             <p className="font-body-md text-body-md text-on-surface-variant max-w-md">
               초순수 및 산업용 역삼투(RO) 멤브레인 필터레이션 설계, 시공, 실시간 원격 수질 진단 및
               24/7 전문 종합 O&amp;M 엔지니어링 솔루션을 제공합니다.
             </p>
-            <div className="flex flex-wrap items-center gap-space-sm pt-space-xs">
-              <span className="inline-flex items-center px-space-xs py-0.5 rounded border border-outline-variant/60 bg-surface-container-lowest font-label-sm text-label-sm text-on-surface-variant">
-                ISO 9001:2015
-              </span>
-              <span className="inline-flex items-center px-space-xs py-0.5 rounded border border-outline-variant/60 bg-surface-container-lowest font-label-sm text-label-sm text-on-surface-variant">
-                ISO 14001:2015
-              </span>
-              <span className="inline-flex items-center px-space-xs py-0.5 rounded border border-outline-variant/60 bg-surface-container-lowest font-label-sm text-label-sm text-on-surface-variant">
-                환경부 수처리 검증
-              </span>
-            </div>
           </div>
 
           {/* Column 1 */}
@@ -131,12 +120,16 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenModal }) => {
               엔지니어링 지원 센터
             </span>
             <div className="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
-              <span className="text-on-surface font-semibold">하이드로퓨어 테크놀로지스(주)</span>
-              <span>{BRAND_ASSETS.address}</span>
-              <span className="tabular-nums">
-                대표전화: {BRAND_ASSETS.officePhone} | 팩스: {BRAND_ASSETS.fax}
+              <span className="text-on-surface font-semibold">CleanWaterTech</span>
+              <span>
+                본사 : 경기도 시흥시 신현로 342
+                <br />
+                공장 : 경기도 화성시 정남면 괘랑2길 94-18
               </span>
-              <span>기술지원 및 E-mail: {BRAND_ASSETS.email}</span>
+              <span className="tabular-nums">
+                대표전화:010-7126-3232 팩스:013-314-2322
+              </span>
+              <span>기술지원 및 E-mail: yjw2141@naver.com</span>
             </div>
           </div>
         </div>
@@ -166,7 +159,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenModal }) => {
               플랜트 안전 가이드라인
             </button>
           </div>
-          <p>© 2024 HydroPure Technologies Inc. All rights reserved. ISO Certified Facility.</p>
+          <p>© 2026 CleanWater Technologies Inc. All rights reserved.</p>
         </div>
       </div>
     </footer>

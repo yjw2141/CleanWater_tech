@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import {
   BRAND_ASSETS,
   CASE_STUDIES,
-  CERTIFICATIONS,
   FAQS,
   PROCESS_STAGES,
   SERVICES,
@@ -197,36 +196,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   </span>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 2. CERTIFICATIONS / PARTNERS TICKER */}
-      <section className="w-full bg-surface-container-low py-space-md">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-margin">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-space-md">
-            <span className="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-bold shrink-0">
-              국제 표준 및 기술 규격 인증
-            </span>
-            <div className="flex flex-wrap items-center gap-space-md md:gap-space-lg justify-center">
-              {CERTIFICATIONS.map((cert) => (
-                <div
-                  key={cert.label}
-                  className="flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container-lowest shadow-sm"
-                >
-                  <span
-                    className={`material-symbols-outlined text-[18px] ${
-                      cert.accent === 'primary' ? 'text-primary' : 'text-tertiary'
-                    }`}
-                  >
-                    {cert.icon}
-                  </span>
-                  <span className="font-label-sm text-label-sm text-on-surface font-semibold">
-                    {cert.label}
-                  </span>
-                </div>
-              ))}
             </div>
           </div>
         </div>
