@@ -790,6 +790,34 @@ th small {
   color: #c6e4f1;
   -webkit-text-fill-color: currentColor;
 }
+.iwf-copy h1 .iwf-lifeblood {
+  color: #ef5350;
+}
+.iwf-copy .iwf-experience {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 0 0 24px;
+  padding: 16px 0;
+  border-top: 1px solid #395064;
+  border-bottom: 1px solid #395064;
+  color: #edf5fa;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.iwf-experience strong {
+  color: #c6e4f1;
+  font-size: 42px;
+  font-weight: 650;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.iwf-experience strong span {
+  margin-left: 5px;
+  font-size: 22px;
+  font-weight: 600;
+}
 .iwf-copy h2 {
   color: #edf5fa;
   font-size: 26px;
@@ -968,7 +996,7 @@ th small {
 }
 .iwf-industries {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   border: 0;
   scroll-margin-top: 112px;
@@ -998,6 +1026,12 @@ th small {
   height: 240px;
   object-fit: cover;
   display: block;
+}
+.iwf-industry:first-child > img {
+  object-position: center 70%;
+}
+.iwf-industry:nth-child(2) > img {
+  object-position: center 65%;
 }
 .iwf-industry-select {
   display: flex;
@@ -1165,7 +1199,7 @@ th small {
   .iwf-visual {
     width: 100%;
     max-width: 760px;
-    height: 440px;
+    height: 500px;
     margin: 24px auto 0;
   }
   .iwf-node {
@@ -1274,7 +1308,7 @@ th small {
     padding: 12px 16px;
   }
   .iwf-visual {
-    height: 380px;
+    height: 440px;
     width: 100%;
     margin: 24px 0 0;
   }

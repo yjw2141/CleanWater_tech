@@ -130,6 +130,7 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="WHY CLEANWATERLABS"
             title="설비보다 먼저, 공정을 이해합니다"
+            description="36년 수처리 엔지니어링 경력을 바탕으로 현장의 조건부터 검토합니다."
           />
           <div className="principles">
             {[

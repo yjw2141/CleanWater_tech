@@ -16,6 +16,7 @@ import {
   Dna,
   Droplets,
   Factory,
+  Wheat,
   Pause,
   Play,
 } from "lucide-react";
@@ -33,8 +34,8 @@ const industries = [
     description:
       "High-purity water for the most demanding precision manufacturing processes.",
     short: "Every detail. Every process. Absolute precision.",
-    image: "/images/industries/semiconductor.jpg",
-    alt: "반도체 제조 클린룸에서 정밀 공정 장비를 운전하는 기술자",
+    image: "/images/industries/ultrapure-water-system.jpg",
+    alt: "여과 탱크, 제어반, 배관으로 구성된 산업용 초순수 제조 설비",
   },
   {
     name: "제약, 바이오",
@@ -45,15 +46,15 @@ const industries = [
     description:
       "Controlled, reliable high-purity water supply for biopharmaceutical production.",
     short: "Consistent purity. Uninterrupted possibility.",
-    image: "/images/industries/bio.jpg",
-    alt: "바이오 생산 공정의 스테인리스 스틸 바이오리액터",
+    image: "/images/industries/pharma-bio-water-system.jpg",
+    alt: "여과 탱크, 제어반과 파란 저장 탱크로 구성된 순수·초순수 제조 설비",
   },
   {
-    name: "Cosmetics",
+    name: "화장품",
     quality: "Purity",
     color: "#C6E4F1",
     icon: Droplets,
-    korean: "코스메틱 · 순수함의 시작",
+    korean: "화장품 · 순수함의 시작",
     description:
       "Purified water engineered as the essential ingredient in cosmetic manufacturing.",
     short: "Pure at the source. Exceptional in every drop.",
@@ -69,8 +70,20 @@ const industries = [
     description:
       "Consistent high-purity water for fine chemical formulation, synthesis, and process cleaning.",
     short: "Controlled water quality. Consistent processes.",
-    image: "/images/industries/bio.jpg",
-    alt: "스테인리스 공정 반응기와 배관 설비 참고 사진",
+    image: "/images/industries/fine-chemical-water-system.jpg",
+    alt: "여과 탱크, RO 모듈, 제어반과 저장 탱크로 구성된 산업용 수처리 설비",
+  },
+  {
+    name: "식품",
+    quality: "Hygiene",
+    color: "#9FCDBB",
+    icon: Wheat,
+    korean: "식품 · 위생적인 생산을 위한 용수",
+    description:
+      "Purified process water for food and beverage production, ingredient preparation, and equipment cleaning.",
+    short: "Clean water. Consistent food production.",
+    image: "/images/industries/food.jpg",
+    alt: "식음료 생산 공정에 사용되는 스테인리스 발효 탱크와 여과 설비",
   },
 ] as const;
 
@@ -121,7 +134,7 @@ function FlowCanvas({ active, paused, reduced }: FlowCanvasProps) {
       const amplification = 1 + emphasis[branch] * 0.14;
       const envelope =
         Math.sin(Math.PI * u) * (0.032 + 0.026 * curve) * amplification;
-      const frequency = 8 + ([9.4, 7.5, 5.8, 8.4][branch] - 8) * curve;
+      const frequency = 8 + ([9.4, 7.5, 5.8, 8.4, 6.8][branch] - 8) * curve;
       const twist = Math.sin(
         u * frequency - phase * 0.37 + branch * 0.35 * curve,
       );
@@ -294,18 +307,24 @@ export function IndustrialWaterFlowHero() {
               <span /> ULTRAPURE WATER SYSTEMS & ENGINEERING
             </div>
             <h1 id="iwf-title">
-              The Lifeblood
+              The <span className="iwf-lifeblood">Lifeblood</span>
               <br />
               of <span>Industry.</span>
             </h1>
             <h2>산업을 움직이는 순수한 흐름</h2>
+            <p className="iwf-experience">
+              <strong>
+                36<span>년</span>
+              </strong>
+              <span>수처리 엔지니어링 경력</span>
+            </p>
             <p className="iwf-description">
-              From semiconductors to biotechnology, cosmetics, and fine
-              chemicals, CleanWaterLabs engineers the essential water systems
-              behind industrial progress.
+              From semiconductors to biotechnology, cosmetics, fine chemicals,
+              and food production, CleanWaterLabs engineers the essential water
+              systems behind industrial progress.
             </p>
             <p className="iwf-korean">
-              반도체부터 제약·바이오, 코스메틱, 정밀·화학까지.
+              반도체부터 제약·바이오, 화장품, 정밀·화학, 식품까지.
               <br />
               산업의 핵심 공정을 연결하는 초순수 설비 솔루션.
             </p>
@@ -328,7 +347,7 @@ export function IndustrialWaterFlowHero() {
           <div
             className="iwf-visual"
             role="group"
-            aria-label="High-purity water flows from one production system to four industries: semiconductors and electronics, pharmaceuticals and biotechnology, cosmetics, and fine chemicals"
+            aria-label="High-purity water flows from one production system to five industries: semiconductors and electronics, pharmaceuticals and biotechnology, cosmetics, fine chemicals, and food production"
           >
             <div className="iwf-visual-heading">
               <span>ONE SOURCE. INFINITE POSSIBILITIES.</span>
@@ -493,26 +512,10 @@ export function IndustrialWaterFlowHero() {
         <details className="iwf-photo-credits">
           <summary>Industry photo credits · 산업 참고 사진</summary>
           <p>
-            Illustrative industry photographs; these are not CleanWaterLabs
-            facilities.
+            반도체·전자, 제약·바이오 및 정밀·화학 카드에는 사용자 제공 설비
+            사진을 사용했습니다. 그 외 사진은 산업 참고 이미지입니다.
           </p>
           <ul>
-            <li>
-              <a href="https://commons.wikimedia.org/wiki/File:Clean_room.jpg">
-                Semiconductor cleanroom — NASA
-              </a>
-              , public domain.
-            </li>
-            <li>
-              <a href="https://commons.wikimedia.org/wiki/File:BTEC_Bioreactors.jpg">
-                BTEC bioreactors — Rick Lawless, BTEC
-              </a>
-              ,{" "}
-              <a href="https://creativecommons.org/licenses/by/3.0/">
-                CC BY 3.0
-              </a>
-              .
-            </li>
             <li>
               <a href="https://commons.wikimedia.org/wiki/File:Cosmetics_production_machine.jpg">
                 Cosmetics production machine — Rodan61
@@ -520,6 +523,16 @@ export function IndustrialWaterFlowHero() {
               ,{" "}
               <a href="https://creativecommons.org/licenses/by-sa/4.0/">
                 CC BY-SA 4.0
+              </a>
+              .
+            </li>
+            <li>
+              <a href="https://commons.wikimedia.org/wiki/File:Stainless_steel_fermenters_and_pad_filtration_machine.jpg">
+                Food and beverage fermentation tanks — Drew Cuddy
+              </a>
+              ,{" "}
+              <a href="https://creativecommons.org/licenses/by-sa/2.0/">
+                CC BY-SA 2.0
               </a>
               .
             </li>
